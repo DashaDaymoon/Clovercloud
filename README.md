@@ -1,0 +1,40 @@
+![Clovercloud](header.png)
+
+# Clovercloud: public test version
+
+A cozy town builder on a floating island, high above a sea of fog. Make a home for eight little peoples, from elves to
+mushroom folk, each with their own tastes. Send scouts into the fog, watch huts grow into townhouses, and wake the old
+stone at the heart of it all.
+
+By Lime Regis. This is an early test version (0.1.0): expect rough edges, and tell us about them.
+
+## Download and play (Linux, 64-bit)
+
+1. Get `Clovercloud-0.1.0-test-linux.tar.gz` from the [latest release](../../releases/latest).
+2. Unpack it and start the game:
+
+```bash
+tar -xzf Clovercloud-0.1.0-test-linux.tar.gz
+./Clovercloud-0.1.0-test-linux/Clovercloud.x86_64
+```
+
+There is nothing to install. The unpacked game takes about 190 MB.
+
+## Good to know
+
+- So far it has only been tested on one fast computer. If it runs slowly, lower the overall quality in Settings, and let us know.
+- English is the main language. German, French, Spanish, Dutch, Japanese and Simplified Chinese are unfinished drafts.
+- Towns saved in this version may not work in later ones.
+
+## Found a problem?
+
+Open an [issue](../../issues) and say what you did, what happened, and which graphics card you have. Please don't post the
+game's `Player.log` as it is: it can contain your user name.
+
+## Credits
+
+Music by YannZ – https://yannz41.itch.io
+Spotify: https://open.spotify.com/intl-it/artist/76CUcHd0t0XViSm9YBbHBw
+Contact: yziango@gmail.com
+
+The licences of the music, typefaces and program library used are in `Licences.txt` beside the game.
