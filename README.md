@@ -20,15 +20,25 @@ tar -xzf Clovercloud-0.1.0-test-linux.tar.gz
 
 There is nothing to install. The unpacked game takes about 190 MB.
 
+## Download and play (Mac, macOS 12 or later)
+
+**This version has not been tried on a Mac yet.** If you start it, please tell us how it went, even if all is well.
+
+1. Get `Clovercloud-0.1.0-test-mac.zip` from the [latest release](../../releases/latest). It is for Apple Silicon and Intel.
+2. Unpack it and open Clovercloud. macOS will stop it, because the game is not registered with Apple.
+3. Open System Settings > Privacy & Security, scroll down and choose **Open Anyway**.
+
+The unpacked game takes about 200 MB. Shortcuts use Ctrl, not Cmd.
+
 ## Good to know
 
-- So far it has only been tested on one fast computer. If it runs slowly, lower the overall quality in Settings, and let us know.
+- So far it has only been tested on one fast computer, with Linux. If it runs slowly, lower the overall quality in Settings, and let us know.
 - English is the main language. German, French, Spanish, Dutch, Japanese and Simplified Chinese are unfinished drafts.
 - Towns saved in this version may not work in later ones.
 
 ## Found a problem?
 
-Open an [issue](../../issues) and say what you did, what happened, and which graphics card you have. Please don't post the
+Open an [issue](../../issues) and say what you did, what happened, and which graphics card (or which Mac and macOS version) you have. Please don't post the
 game's `Player.log` as it is: it can contain your user name.
 
 ## Credits
