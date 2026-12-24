@@ -8,6 +8,16 @@ stone at the heart of it all.
 
 By Lime Regis. This is an early test version (0.1.0): expect rough edges, and tell us about them.
 
+## Download and play (Windows, 64-bit)
+
+**This version has only been run on Linux through Proton, not on a real Windows PC yet.** Please tell us how it goes.
+
+1. Get `Clovercloud-0.1.0-test-windows.zip` from the [latest release](../../releases/latest).
+2. Right-click it, choose **Extract All**, and start `Clovercloud.exe` in the new folder.
+3. Windows may warn about an unknown publisher: choose **More info**, then **Run anyway**.
+
+There is nothing to install. The unpacked game takes about 190 MB.
+
 ## Download and play (Linux, 64-bit)
 
 1. Get `Clovercloud-0.1.0-test-linux.tar.gz` from the [latest release](../../releases/latest).
