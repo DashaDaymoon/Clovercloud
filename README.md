@@ -6,45 +6,46 @@ A cozy town builder on a floating island, high above a sea of fog. Make a home f
 mushroom folk, each with their own tastes. Send scouts into the fog, watch huts grow into townhouses, and wake the old
 stone at the heart of it all.
 
-By Lime Regis. This is an early test version (0.1.0): expect rough edges, and tell us about them.
+By Lime Regis. This is an early test version (0.2.0): expect rough edges, and tell us about them.
 
 ## Download and play (Windows, 64-bit)
 
 **This version has only been run on Linux through Proton, not on a real Windows PC yet.** Please tell us how it goes.
 
-1. Get `Clovercloud-0.1.0-test-windows.zip` from the [latest release](../../releases/latest).
+1. Get `Clovercloud-0.2.0-test-windows.zip` from the [latest release](../../releases/latest).
 2. Right-click it, choose **Extract All**, and start `Clovercloud.exe` in the new folder.
 3. Windows may warn about an unknown publisher: choose **More info**, then **Run anyway**.
 
-There is nothing to install. The unpacked game takes about 190 MB.
+There is nothing to install. The unpacked game takes about 200 MB.
 
 ## Download and play (Linux, 64-bit)
 
-1. Get `Clovercloud-0.1.0-test-linux.tar.gz` from the [latest release](../../releases/latest).
+1. Get `Clovercloud-0.2.0-test-linux.tar.gz` from the [latest release](../../releases/latest).
 2. Unpack it and start the game:
 
 ```bash
-tar -xzf Clovercloud-0.1.0-test-linux.tar.gz
-./Clovercloud-0.1.0-test-linux/Clovercloud.x86_64
+tar -xzf Clovercloud-0.2.0-test-linux.tar.gz
+./Clovercloud-0.2.0-test-linux/Clovercloud.x86_64
 ```
 
-There is nothing to install. The unpacked game takes about 190 MB.
+There is nothing to install. The unpacked game takes about 200 MB.
 
 ## Download and play (Mac, macOS 12 or later)
 
-**This version has not been tried on a Mac yet.** If you start it, please tell us how it went, even if all is well.
+**Version 0.1.0 ran on a Mac; this one has not been tried on one yet.** If you start it, please tell us how it went, even if all is well.
 
-1. Get `Clovercloud-0.1.0-test-mac.zip` from the [latest release](../../releases/latest). It is for Apple Silicon and Intel.
+1. Get `Clovercloud-0.2.0-test-mac.zip` from the [latest release](../../releases/latest). It is for Apple Silicon and Intel.
 2. Unpack it and open Clovercloud. macOS will stop it, because the game is not registered with Apple.
 3. Open System Settings > Privacy & Security, scroll down and choose **Open Anyway**.
 
-The unpacked game takes about 200 MB. Shortcuts use Ctrl, not Cmd.
+The unpacked game takes about 200 MB. Shortcuts use Ctrl, not Cmd. Zooming does not work with a trackpad yet, so use a mouse.
 
 ## Good to know
 
-- So far it has only been tested on one fast computer, with Linux. If it runs slowly, lower the overall quality in Settings, and let us know.
+- So far it has mostly been tested on one fast computer, with Linux. If it runs slowly, lower the overall quality in Settings, and let us know.
 - English is the main language. German, French, Spanish, Dutch, Japanese and Simplified Chinese are unfinished drafts.
-- Towns saved in this version may not work in later ones.
+- You can play with mouse and keyboard or with a controller.
+- Towns saved in 0.1.0 may not work in this version, and towns saved in this one may not work in later ones.
 
 ## Found a problem?
 
