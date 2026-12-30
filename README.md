@@ -6,13 +6,13 @@ A cozy town builder on a floating island, high above a sea of fog. Make a home f
 mushroom folk, each with their own tastes. Send scouts into the fog, watch huts grow into townhouses, and wake the old
 stone at the heart of it all.
 
-By Lime Regis. This is an early test version (0.4.0): expect rough edges, and tell us about them.
+By Lime Regis. This is an early test version (0.5.0): expect rough edges, and tell us about them.
 
 ## Download and play (Windows, 64-bit)
 
 **This version has only been run on Linux through Proton, not on a real Windows PC yet.** Please tell us how it goes.
 
-1. Get `Clovercloud-0.4.0-test-windows.zip` from the [latest release](../../releases/latest).
+1. Get `Clovercloud-0.5.0-test-windows.zip` from the [latest release](../../releases/latest).
 2. Right-click it, choose **Extract All**, and start `Clovercloud.exe` in the new folder.
 3. Windows may warn about an unknown publisher: choose **More info**, then **Run anyway**.
 
@@ -20,12 +20,12 @@ There is nothing to install. The unpacked game takes about 380 MB.
 
 ## Download and play (Linux, 64-bit)
 
-1. Get `Clovercloud-0.4.0-test-linux.tar.gz` from the [latest release](../../releases/latest).
+1. Get `Clovercloud-0.5.0-test-linux.tar.gz` from the [latest release](../../releases/latest).
 2. Unpack it and start the game:
 
 ```bash
-tar -xzf Clovercloud-0.4.0-test-linux.tar.gz
-./Clovercloud-0.4.0-test-linux/Clovercloud.x86_64
+tar -xzf Clovercloud-0.5.0-test-linux.tar.gz
+./Clovercloud-0.5.0-test-linux/Clovercloud.x86_64
 ```
 
 There is nothing to install. The unpacked game takes about 320 MB.
@@ -34,7 +34,7 @@ There is nothing to install. The unpacked game takes about 320 MB.
 
 **Version 0.1.0 ran on a Mac; this one has not been tried on one yet.** If you start it, please tell us how it went, even if all is well.
 
-1. Get `Clovercloud-0.4.0-test-mac.zip` from the [latest release](../../releases/latest). It is for Apple Silicon and Intel.
+1. Get `Clovercloud-0.5.0-test-mac.zip` from the [latest release](../../releases/latest). It is for Apple Silicon and Intel.
 2. Unpack it and open Clovercloud. macOS will stop it, because the game is not registered with Apple.
 3. Open System Settings > Privacy & Security, scroll down and choose **Open Anyway**.
 
@@ -46,10 +46,11 @@ The unpacked game takes about 330 MB. Shortcuts use Ctrl, not Cmd. Zooming does 
   Settings > Graphics > Test this computer: it finds settings that suit yours. Let us know how it went.
 - English is the main language. German, French, Spanish, Dutch, Japanese and Simplified Chinese are unfinished drafts.
 - You can play with mouse and keyboard or with a controller.
-- "Play with friends" in the pause menu lets up to three friends join you with a code of six letters. You can look around on
-  each other's islands, not build or trade there. Everybody needs the same version. It is new, and so far only
-  tried on one computer. It connects, by way of Cloudflare, to a small server of ours, which writes nothing down about you and
-  can be down at times.
+- "Play together" on the title screen is an island for two: each builds a town on their own half, and a Border Town in the
+  middle opens trade between them. "Play with friends" in the pause menu lets up to three friends join you with a code of six
+  letters and look around on each other's islands, not build or trade there. Everybody needs the same version. Both are new, and
+  so far only tried on one computer. They connect, by way of Cloudflare, to a small server of ours, which writes nothing down
+  about you and can be down at times.
 - Towns saved in 0.2.0 or later should load; those from 0.1.0 may not. Towns saved in this version may not work in later ones.
 
 ## Found a problem?
